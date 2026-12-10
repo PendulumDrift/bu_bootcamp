@@ -1,0 +1,14 @@
+=== Grade Analysis Report ===
+Total scores processed: 12
+Invalid lines skipped: 2
+
+Average: 77.66666666666667
+High: 100
+Low: 45
+
+Grade Distribution:
+  A (90-100):   3
+  B (80-89):    3
+  C (70-79):    3
+  D (60-69):    1
+  F (below 60):     2
