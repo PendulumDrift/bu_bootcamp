@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"name": "bu_bootcamp",
+			"path": ".."
+		}
+	],
+	"settings": {
+		"java.project.sourcePaths": [
+			"Module4/bootcamp_PD/bu_bootcamp/lib"
+		],
+		"java.project.referencedLibraries": [
+			"Module4/bootcamp_PD/bu_bootcamp/lib/junit-platform-console-standalone-6.1.3.jar"
+		]
+	}
+}
